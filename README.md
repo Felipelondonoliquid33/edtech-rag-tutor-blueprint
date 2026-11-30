@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="./assets/banner.svg" alt="EdTech RAG AI Tutor Blueprint Banner" width="100%" />
+</div>
+
 # EdTech RAG AI Tutor — Production Architecture & Delivery Blueprint
 
 > **Production Case Study (Praxuz AI Tutor)** — Read-only, non-root Docker microservice delivering grounded multimedia support for a live EdTech campus, without exposing LMS/CMS write credentials.
