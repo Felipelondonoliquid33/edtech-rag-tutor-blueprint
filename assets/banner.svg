@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 230" width="1200" height="230" role="img" aria-label="EdTech RAG AI Tutor Blueprint">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B0F17"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1E293B" stroke-width="0.6" opacity="0.5"/>
+    </pattern>
+    <style>
+      .t-sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; }
+      .t-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    </style>
+  </defs>
+  <rect width="1200" height="230" rx="16" fill="url(#bg)"/>
+  <rect width="1200" height="230" rx="16" fill="url(#grid)"/>
+  <rect x="1" y="1" width="1198" height="228" rx="15" fill="none" stroke="#243247" stroke-width="1.4"/>
+  <rect x="44" y="28" width="96" height="4" rx="2" fill="#34D399"/>
+  <text x="44" y="58" fill="#34D399" font-size="12" font-weight="700" letter-spacing="1.2" class="t-mono">PRODUCTION CASE STUDY · PRAXUZ AI TUTOR</text>
+  <text x="44" y="110" fill="#F8FAFC" font-size="38" font-weight="800" letter-spacing="-0.8" class="t-sans">EdTech RAG AI Tutor Blueprint</text>
+  <text x="44" y="146" fill="#94A3B8" font-size="16" class="t-sans">Read-only, non-root Docker microservice with multimedia RAG, 35/35 passing evals, and 2.2s average latency.</text>
+  <rect x="44" y="176" width="180" height="28" rx="7" fill="#162234" stroke="#293C56"/><text x="134.0" y="194" text-anchor="middle" fill="#E2E8F0" font-size="11.5" font-weight="600" class="t-mono">35/35 Evals Passing</text><rect x="236" y="176" width="156" height="28" rx="7" fill="#162234" stroke="#293C56"/><text x="314.0" y="194" text-anchor="middle" fill="#E2E8F0" font-size="11.5" font-weight="600" class="t-mono">2.2s Avg Latency</text><rect x="404" y="176" width="188" height="28" rx="7" fill="#162234" stroke="#293C56"/><text x="498.0" y="194" text-anchor="middle" fill="#E2E8F0" font-size="11.5" font-weight="600" class="t-mono">Non-Root · Read-Only</text><rect x="604" y="176" width="164" height="28" rx="7" fill="#162234" stroke="#293C56"/><text x="686.0" y="194" text-anchor="middle" fill="#E2E8F0" font-size="11.5" font-weight="600" class="t-mono">Multimedia RAG KB</text><rect x="780" y="176" width="188" height="28" rx="7" fill="#162234" stroke="#293C56"/><text x="874.0" y="194" text-anchor="middle" fill="#E2E8F0" font-size="11.5" font-weight="600" class="t-mono">Zero LMS Write Creds</text>
+</svg>
